@@ -1,0 +1,9 @@
+[submodule "lost-and-found-website-ui"]
+	path = lost-and-found-website-ui
+	url = https://github.com/DlaminiSli/lost-and-found-website-ui.git
+[submodule "spa-booking-app-ui"]
+	path = spa-booking-app-ui
+	url = https://github.com/DlaminiSli/spa-booking-app-ui.git
+[submodule "CRM-Dashboard-UI"]
+	path = CRM-Dashboard-UI
+	url = https://github.com/DlaminiSli/CRM-Dashboard-UI.git
